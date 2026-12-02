@@ -1,0 +1,5 @@
+iso/
+vms/
+*.iso
+*.vdi
+.DS_Store
